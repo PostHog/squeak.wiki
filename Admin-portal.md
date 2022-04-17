@@ -1,4 +1,4 @@
-### Manage questions asked on your site, import community threads from Slack, moderators, and integrations.
+Manage questions asked on your site, import community threads from Slack, moderators, and integrations.
 
 # Questions
 
