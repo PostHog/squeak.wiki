@@ -71,16 +71,16 @@ Some fields require [converting HEX color values to RGB](https://www.webfx.com/w
 ```
 <style>
   :root {
-		// COLORS
-		--squeak-button-color: 29, 74, 255;   // rgb triplet, no hex
-		--squeak-primary-color: 0, 0, 0;      // rgb triplet, no hex, used for text
-		--squeak-warning-color: #FFF7E9;      // for form warnings or errors
-		--squeak-thread-border-style: dashed; // lines that tie replies to questions
-    --squeak-input-text-color: 0, 0, 0; // rgb tripet, useful on dark input backgrounds
-		--squeak-input-background-color: #fff; // optionally use 'transparent' for no background
-		// SIZING
-		--squeak-border-radius: .25rem;       // adjusts all radii proportionally
-		--squeak-base-font-size: 16px;        // eg: decrease 1px to scale down all text
+    // COLORS
+    --squeak-button-color: 29, 74, 255;    // rgb triplet, no hex
+    --squeak-primary-color: 0, 0, 0;       // rgb triplet, no hex, used for text
+    --squeak-warning-color: #FFF7E9;       // for form warnings or errors
+    --squeak-thread-border-style: dashed;  // thread lines that tie replies to questions
+    --squeak-input-text-color: 0, 0, 0;    // rgb triplet, useful on dark input backgrounds
+    --squeak-input-background-color: transparent; // hex, rgb, rgba
+    // SIZING
+    --squeak-border-radius: .25rem;        // adjusts all radii proportionally
+    --squeak-base-font-size: 16px;         // eg: decrease 1px to scale down all text
   }
 </style>
 ```
