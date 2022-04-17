@@ -10,4 +10,4 @@
 ### Other links
 
 - [**Squeak! roadmap**](https://github.com/orgs/PostHog/projects/40) (hosted on GitHub)
-- Squeak! was created by [PostHog](https://posthog.com)
+- Squeak! was created by [**PostHog**](https://posthog.com)
