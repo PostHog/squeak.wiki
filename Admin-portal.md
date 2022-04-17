@@ -1,6 +1,4 @@
-# Admin portal
-
-## Manage questions asked on your site, import community threads from Slack, moderators, and integrations.
+_Manage questions asked on your site, import community threads from Slack, moderators, and integrations._
 
 # Questions
 
