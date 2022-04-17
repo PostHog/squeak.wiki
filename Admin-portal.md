@@ -32,8 +32,8 @@ Questions in a CSV can be imported, using the following schema:
 
 1. Timestamp (optional)
 2. Relative URL where question should appear (array)
-    1. Eg: `[‘/docs/events’]`
-    2. Eg: `[/docs/events’, ‘/docs/actions’]`
+    1. Eg: `['/docs/events']`
+    2. Eg: `['/docs/events', '/docs/actions']`
 3. Author name (optional)
 4. Author email (optional)
 5. Question title
@@ -122,7 +122,7 @@ You can invite a team member as a moderator or admin. Their role will be set to 
 
 If you run a community Slack, this lets you import threads as if the conversation took place on your site.
 
-Follow the setup instructions under *Integrations* (TODO: link to integrations doc).
+Follow the [setup instructions](Integrations#importing-slack-threads).
 
 ![Untitled 3](https://user-images.githubusercontent.com/154479/163722174-cfb719d8-f582-488f-bd51-ab8af50c5325.png)
 
@@ -174,7 +174,7 @@ By default, your script can be installed on any site. You can prevent your scrip
 
 ## Alerts
 
-Squeak! supports webhooks and Slack notifications (so moderators get alerted when someone asks a question). Learn how to set these up in the Integrations (TODO: link to integrations) docs.
+Squeak! supports webhooks and Slack notifications (so moderators get alerted when someone asks a question). Learn how to set these up [in the Integrations docs](Integrations#alerts).
 
 ## Email notifications
 
