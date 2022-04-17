@@ -180,6 +180,6 @@ Squeak! supports webhooks and Slack notifications (so moderators get alerted whe
 
 ### Mailgun
 
-Squeak! offers Mailgun support so emails sent to your users come from your domain name. [Learn how to set it up.](Integrations#Mailgun)
+Squeak! offers [Mailgun](https://mailgun.com) support so emails sent to your users come from your domain name. [Learn how to set it up.](Integrations#Mailgun)
 
 Note: We strongly recommend setting up Mailgun or users won’t be notified of replies to their question.
