@@ -10,7 +10,7 @@ All questions posted to any webpage where Squeak!’s widget is installed are li
 
 By default, questions are posted automatically. This is indicated by a green check mark in the upper right.
 
-To optionally enable moderation mode, which requires questions to be approved before being visible on your site, visit the Settings page (TODO: link to this section of this doc).
+To optionally enable [moderation mode](#publish-new-posts-automatically-moderation-mode), which requires questions to be approved before being visible on your site, visit the Settings page.
 
 ### **Question sources**
 
@@ -24,7 +24,7 @@ When a question is asked, Squeak! stores the relative URL. When that URL is visi
 
 ### **Questions imported via Slack**
 
-Designed to allow you to rescue valuable threads with customers in a Slack community that you’d like to make indexable, these questions aren’t initially tied to a specific webpage. If a URL isn’t specified for a question to be displayed, the question will show this and prompt for one to be added. (Learn more in the Import Slack threads section (TODO: link this).)
+Designed to allow you to rescue valuable threads with customers in a Slack community that you’d like to make indexable, these questions aren’t initially tied to a specific webpage. If a URL isn’t specified for a question to be displayed, the question will show this and prompt for one to be added. (Learn more in [Importing Slack threads](Integrations#importing-slack-threads).)
 
 ### **Questions imported by CSV (coming soon)**
 
