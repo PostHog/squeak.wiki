@@ -1,4 +1,4 @@
-## Embed Squeak! into any page of your site with a JavaScript embed or React component.
+Embed Squeak! into any page of your site with a JavaScript embed or React component.
 
 # Threads
 
