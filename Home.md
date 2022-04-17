@@ -1,6 +1,6 @@
 ### Table of contents
 
-1. [**Embeddable widget** (JavaScript, React)](Embeddable-widget-(JS,-React))
+1. [**Embeddable widget**](Embeddable-widget-(JS,-React)) (JavaScript, React)
 1. [**Admin portal**](admin-portal)
 1. [**Integrations**](integrations)
 1. [**Self-hosting**](self-hosting)
