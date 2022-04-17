@@ -7,6 +7,7 @@
 1. [**API**](api)
 1. [**Local development**](local-development)
 
-### Related
+### Other links
 
-[**Squeak! roadmap**](https://github.com/orgs/PostHog/projects/40) (hosted on GitHub)
+- [**Squeak! roadmap**](https://github.com/orgs/PostHog/projects/40) (hosted on GitHub)
+- Squeak! was created by [PostHog](https://posthog.com)
