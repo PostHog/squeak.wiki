@@ -30,6 +30,17 @@ Squeak! also supports generic outgoing webhooks. Great for Zapier automations! E
 
 ```
 
+# Mailgun
+
+Send email notifications to users when they receive a reply to their question. To configure these, you'll need a [Mailgun](https://mailgun.com) account. This will allow the notifications to be sent from your domain.
+
+On the Squeak! settings page, you'll need to fill in two fields:
+
+1. Mailgun API key
+    _Mailgun → User → API Keys → Private API Key_
+2. Mailgun domain
+    _Choose the sending domain from Sending → Domains_
+
 # Importing Slack threads
 
 Import recent Slack threads and display them on specific pages of your site. This allows you to answer a question from your Slack community *once* and let others see your answer where users are most likely to ask it.
