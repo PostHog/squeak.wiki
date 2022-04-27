@@ -71,18 +71,20 @@ Some fields require [converting HEX color values to RGB](https://www.webfx.com/w
 ```
 <style>
   :root {
-    // COLORS
-    --squeak-button-color: 29, 74, 255;    // rgb triplet, no hex
-    --squeak-primary-color: 0, 0, 0;       // rgb triplet, no hex, used for text
-    --squeak-warning-color: #FFF7E9;       // for form warnings or errors
-    --squeak-thread-border-style: dashed;  // thread lines that tie replies to questions
-    --squeak-input-text-color: 0, 0, 0;    // rgb triplet, useful on dark input backgrounds
-    --squeak-input-background-color: transparent; // hex, rgb, rgba
-    // SIZING
-    --squeak-border-radius: .25rem;        // adjusts all radii proportionally
-    --squeak-base-font-size: 16px;         // eg: decrease 1px to scale down all text
+    /* COLORS */
+    --squeak-button-color: 29, 74, 255;           /* rgb triplet, no hex */
+    --squeak-primary-color: 0, 0, 0;              /* rgb triplet, no hex, used for text */
+    --squeak-default-avatar-fill: 255, 255, 255;  /* when there's no avatar, this is the fill color behind the gray avatar (should match your background)
+    --squeak-warning-color: #FFF7E9;              /* for form warnings or errors */
+    --squeak-thread-border-style: dashed;         /* thread lines that tie replies to questions */
+    --squeak-input-text-color: 0, 0, 0;           /* rgb triplet, useful on dark input backgrounds */
+    --squeak-input-background-color: transparent; /* hex, rgb, rgba */
+    /* SIZING */
+    --squeak-border-radius: .25rem;               /* adjusts all radii proportionally */
+    --squeak-base-font-size: 16px;                /* eg: decrease 1px to scale down all text */
+    /* OTHER */
+    --squeak-link-text-decoration: underline;     /* none | underline | dashed | etc */
+    --squeak-button-weight: bold;                 /* normal | bold | 600 | etc */
   }
 </style>
 ```
-
-Note that the above snippet works in React, but in regular HTML, you’ll need to encapsulate the comments (beginning with `//`) like /* this */ for it to be valid CSS.
