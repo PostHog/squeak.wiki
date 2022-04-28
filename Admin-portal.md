@@ -66,13 +66,13 @@ This can be done on the thread page.
 
 ## **Managing a thread**
 
-The contents of questions can be edited. This is intended to allow moderators to make questions more clear, and for removing any sensitive information an author may have posted.
+Coming soon: The contents of questions can be edited. This is intended to allow moderators to make questions more clear, and for removing any sensitive information an author may have posted.
 
-![Untitled 1](https://user-images.githubusercontent.com/154479/163722166-95feaee5-c4f1-4abb-8c80-58fe08724e23.png)
+<img width="462" alt="image" src="https://user-images.githubusercontent.com/154479/165789728-c48b840e-e096-4734-a80e-c5cfa806f0b3.png">
 
-### Title
+### Subject
 
-This is the title the user wrote in the question box, but you can adjust the title of the question for brevity. (In the future, this will be turned into an [SEO-friendly slug](https://github.com/PostHog/squeak/issues/119)!)
+This is the subject the user wrote in the question box, but you can adjust the title of the question for brevity. (In the future, this will be turned into an [SEO-friendly slug](https://github.com/PostHog/squeak/issues/119)!)
 
 ### **Show this question on…**
 
@@ -82,7 +82,9 @@ If the question was asked on your site, the relative path to that page will be d
 /docs/events
 ```
 
-You can add additional URLs, separated by commas. (This is useful if the answer applies to multiple pages.)
+You can add additional URLs by clicking the _Add page_ button and entering an additional URL.
+
+<img width="431" alt="image" src="https://user-images.githubusercontent.com/154479/165789610-4ef31309-4a13-46d0-9b19-ab1987b070c1.png">
 
 ```jsx
 /docs/events, /docs/actions
@@ -98,7 +100,7 @@ If a question was previously marked as resolved, it can be re-opened here. Untic
 
 ### **Deleting a thread**
 
-A thread can be permanently deleted here. This will also delete the replies to the thread. (TODO: confirm we’re deleting replies from the DB!)
+A thread can be permanently deleted here.
 
 # **Profiles**
 
@@ -114,7 +116,7 @@ The Profiles section shows all user records from your database. This includes ad
 
 ### **Adding a moderator or admin**
 
-You can invite a team member as a moderator or admin. Their role will be set to Moderator by default. (TODO: confirm this) You can upgrade them to Admin manually.
+You can invite a team member as a moderator or admin. Their role will be set to Moderator by default. You can upgrade them to Admin manually.
 
 ![Untitled 2](https://user-images.githubusercontent.com/154479/163722171-2d8dadcf-6d98-472f-a0db-8d68ab3c2cb7.png)
 
@@ -138,7 +140,7 @@ If you don’t add a slug, the thread will be imported and live in your question
 
 Squeak! has two options for embedding:
 
-1. [squeak-react](https://github.com/posthog/squeak-react) - for React-based sites, including Gatsby (TODO: confirm if this is backwards)
+1. [squeak-react](https://github.com/posthog/squeak-react) - for React-based sites
 2. [squeak.js](https://github.com/PostHog/squeak-snippet) - for all other sites
 
 Just drop in the widget wherever you want it to appear. Examples:
