@@ -60,9 +60,9 @@ In the future, we plan on displaying other information about the poster like [nu
 
 ## **Deleting an individual reply**
 
-This can be done on the thread page. (TODO: Update screenshot after this UI gets updated)
+This can be done on the thread page.
 
-![AB950325-BBE9-4A3E-BAF5-BCCA76008946](https://user-images.githubusercontent.com/154479/163722160-3c106a2e-c10f-4348-9e8e-1154e0fdac63.jpeg)
+<img width="1471" alt="image" src="https://user-images.githubusercontent.com/154479/165789410-046ada64-c6b1-4175-87ac-4c06a4259fb0.png">
 
 ## **Managing a thread**
 
