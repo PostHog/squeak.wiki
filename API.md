@@ -5,4 +5,4 @@
 | Getting threads | /api/questions |  | organizationId: string, slug: [string], published: boolean, perPage: number |
 | Resolving threads | /api/question/resolve |  | token: string, messageId: string, replyId: string, organizationId: string, resolved: boolean |
 
-TODO: check /pages/api in main repo for all
+_Note: This article is WIP. For now, you can find API endpoints in the [/pages/api](https://github.com/PostHog/squeak/tree/master/pages/api) folder._
