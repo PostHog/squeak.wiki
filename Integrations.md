@@ -40,6 +40,9 @@ On the Squeak! settings page, you'll need to fill in two fields:
     _Mailgun → User → API Keys → Private API Key_
 2. Mailgun domain
     _Choose the sending domain from Sending → Domains_
+3. Mailgun from name
+4. Mailgun from email
+
 
 # Importing Slack threads
 
