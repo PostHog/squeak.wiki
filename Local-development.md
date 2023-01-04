@@ -74,5 +74,5 @@ npx openapi-typescript "<https://YOUR_DATABASE_URL.supabase.co/rest/v1/?apikey=>
 
 # Running squeak-react
 
-1. Run `yarn start`
-2. Add API key and values to the `<Squeak />` component in `demo/src/index.js`
+1. Add API key and values to the `<Squeak />` component in `src/main.tsx`
+2. Run `yarn dev`
